@@ -6,6 +6,7 @@ using Operators;
 using Remainder;
 using Var;
 using Const;
+using StoringData;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -15,5 +16,6 @@ Operator.Run();
 Remainders.Run();
 Vars.Run();
 Consts.Run();
+StoringDatas.Run();
 
 Console.WriteLine("Hello, World!");

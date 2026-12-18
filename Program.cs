@@ -7,6 +7,7 @@ using Remainder;
 using Var;
 using Const;
 using StoringData;
+using OddAndEvenChecker;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -17,5 +18,6 @@ Remainders.Run();
 Vars.Run();
 Consts.Run();
 StoringDatas.Run();
+OddAndEvenCheckers.Run();
 
 Console.WriteLine("Hello, World!");

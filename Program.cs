@@ -5,6 +5,7 @@ using BooleanDataTypes;
 using Operators; 
 using Remainder;
 using Var;
+using Const;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -13,5 +14,6 @@ BooleanDataType.Run();
 Operator.Run();
 Remainders.Run();
 Vars.Run();
+Consts.Run();
 
 Console.WriteLine("Hello, World!");

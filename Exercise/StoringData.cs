@@ -6,9 +6,9 @@ namespace StoringData
         {
             Console.WriteLine("----------------");
 
-            var name = "Aba";
-            var number = "08177777";
-            var age = 23;
+            var name = "Aba", 
+                number = "08177777", 
+                age = 23;
 
 
             Console.WriteLine(name);

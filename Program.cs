@@ -9,7 +9,8 @@ using Const;
 using StoringData;
 using OddAndEvenChecker;
 // using ConsoleIO;
-using IfStatement;
+// using IfStatement;
+using SwitchStatement;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -22,7 +23,8 @@ Consts.Run();
 StoringDatas.Run();
 OddAndEvenCheckers.Run();
 // ConsoleIOs.Run(); //----   just. to stop this part from running everytime i start my console 
-IfStatements.Run();
+// IfStatements.Run();
+SwitchStatements.Run();
 
 
-Console.WriteLine("Hello, World!");
+// Console.WriteLine("Hello, World!");

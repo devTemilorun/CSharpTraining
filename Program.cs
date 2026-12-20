@@ -16,7 +16,8 @@ using OddAndEvenChecker;
 // using ConditionalOperator;
 // using NumericFormatting;
 // using TryParse;
-using TimesTable;
+// using TimesTable;
+using FizzBuzz;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -36,7 +37,8 @@ OddAndEvenCheckers.Run();
 // ConditionalOperators.Run();
 // NumericFormattings.Run();
 // TryParses.Run();
-TimesTables.Run();
+// TimesTables.Run();
+FizzBuzzs.Run();
 
 
 // Console.WriteLine("Hello, World!");

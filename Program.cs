@@ -11,7 +11,8 @@ using OddAndEvenChecker;
 // using ConsoleIO;
 // using IfStatement;
 // using SwitchStatement;
-using ForLoops;
+// using ForLoops;
+using WhileLoops;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -26,6 +27,7 @@ OddAndEvenCheckers.Run();
 // ConsoleIOs.Run(); //----   just. to stop this part from running everytime i start my console 
 // IfStatements.Run();
 // SwitchStatements.Run();
-ForLoop.Run();
+// ForLoop.Run();
+WhileLoop.Run();
 
 // Console.WriteLine("Hello, World!");

@@ -12,7 +12,8 @@ using OddAndEvenChecker;
 // using IfStatement;
 // using SwitchStatement;
 // using ForLoops;
-using WhileLoops;
+// using WhileLoops;
+using ConditionalOperator;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -28,6 +29,8 @@ OddAndEvenCheckers.Run();
 // IfStatements.Run();
 // SwitchStatements.Run();
 // ForLoop.Run();
-WhileLoop.Run();
+// WhileLoop.Run();
+ConditionalOperators.Run();
+
 
 // Console.WriteLine("Hello, World!");

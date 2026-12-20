@@ -10,7 +10,8 @@ using StoringData;
 using OddAndEvenChecker;
 // using ConsoleIO;
 // using IfStatement;
-using SwitchStatement;
+// using SwitchStatement;
+using ForLoops;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -24,7 +25,7 @@ StoringDatas.Run();
 OddAndEvenCheckers.Run();
 // ConsoleIOs.Run(); //----   just. to stop this part from running everytime i start my console 
 // IfStatements.Run();
-SwitchStatements.Run();
-
+// SwitchStatements.Run();
+ForLoop.Run();
 
 // Console.WriteLine("Hello, World!");

@@ -15,7 +15,8 @@ using OddAndEvenChecker;
 // using WhileLoops;
 // using ConditionalOperator;
 // using NumericFormatting;
-using TryParse;
+// using TryParse;
+using TimesTable;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -34,7 +35,8 @@ OddAndEvenCheckers.Run();
 // WhileLoop.Run();
 // ConditionalOperators.Run();
 // NumericFormattings.Run();
-TryParses.Run();
+// TryParses.Run();
+TimesTables.Run();
 
 
 // Console.WriteLine("Hello, World!");

@@ -25,6 +25,7 @@ using OddAndEvenChecker;
 // using EmptyString;
 // using StringEqualsFunction;
 using StringIteration;
+using StringIsNullOrEmpty;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -52,7 +53,8 @@ OddAndEvenCheckers.Run();
 // StringConcatenations.Run();
 // EmptyStrings.Run();
 // StringEqualsFunctions.Run();
-StringIterations.Run();
+// StringIterations.Run();
+StringIsNullOrEmptys.Run();
 
 
 // Console.WriteLine("Hello, World!");

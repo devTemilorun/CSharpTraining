@@ -22,7 +22,8 @@ using OddAndEvenChecker;
 // using StringFormatting;
 // using StringInterpolation;
 // using StringConcatenation;
-using EmptyString;
+// using EmptyString;
+using StringEqualsFunction;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -48,7 +49,8 @@ OddAndEvenCheckers.Run();
 // StringFormattings.Run();
 // StringInterpolations.Run();
 // StringConcatenations.Run();
-EmptyStrings.Run();
+// EmptyStrings.Run();
+StringEqualsFunctions.Run();
 
 
 // Console.WriteLine("Hello, World!");

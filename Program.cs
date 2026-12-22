@@ -19,7 +19,8 @@ using OddAndEvenChecker;
 // using TimesTable;
 // using FizzBuzz;
 // using VerbatimStringLiteral;
-using StringFormatting;
+// using StringFormatting;
+using StringInterpolation;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -42,7 +43,8 @@ OddAndEvenCheckers.Run();
 // TimesTables.Run();
 // FizzBuzzs.Run();
 // VerbatimStringLiterals.Run();
-StringFormattings.Run();
+// StringFormattings.Run();
+StringInterpolations.Run();
 
 
 // Console.WriteLine("Hello, World!");

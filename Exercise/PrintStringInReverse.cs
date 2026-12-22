@@ -22,6 +22,8 @@ namespace PrintStringInReverse
             {
                 Console.Write(message[i]);
             }
+
+            
         }
     }
 }

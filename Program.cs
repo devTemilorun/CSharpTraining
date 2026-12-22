@@ -23,7 +23,8 @@ using OddAndEvenChecker;
 // using StringInterpolation;
 // using StringConcatenation;
 // using EmptyString;
-using StringEqualsFunction;
+// using StringEqualsFunction;
+using StringIteration;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -50,7 +51,8 @@ OddAndEvenCheckers.Run();
 // StringInterpolations.Run();
 // StringConcatenations.Run();
 // EmptyStrings.Run();
-StringEqualsFunctions.Run();
+// StringEqualsFunctions.Run();
+StringIterations.Run();
 
 
 // Console.WriteLine("Hello, World!");

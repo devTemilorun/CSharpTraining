@@ -21,7 +21,8 @@ using OddAndEvenChecker;
 // using VerbatimStringLiteral;
 // using StringFormatting;
 // using StringInterpolation;
-using StringConcatenation;
+// using StringConcatenation;
+using EmptyString;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -46,7 +47,8 @@ OddAndEvenCheckers.Run();
 // VerbatimStringLiterals.Run();
 // StringFormattings.Run();
 // StringInterpolations.Run();
-StringConcatenations.Run();
+// StringConcatenations.Run();
+EmptyStrings.Run();
 
 
 // Console.WriteLine("Hello, World!");

@@ -20,7 +20,8 @@ using OddAndEvenChecker;
 // using FizzBuzz;
 // using VerbatimStringLiteral;
 // using StringFormatting;
-using StringInterpolation;
+// using StringInterpolation;
+using StringConcatenation;
 
 DataTypes.Run();
 TextDataTypes.Run();
@@ -44,7 +45,8 @@ OddAndEvenCheckers.Run();
 // FizzBuzzs.Run();
 // VerbatimStringLiterals.Run();
 // StringFormattings.Run();
-StringInterpolations.Run();
+// StringInterpolations.Run();
+StringConcatenations.Run();
 
 
 // Console.WriteLine("Hello, World!");
